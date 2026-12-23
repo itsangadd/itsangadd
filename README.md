@@ -1,21 +1,16 @@
 <h1 align="center">Hey 👋 I'm Angad</h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/itsangadd/itsangadd/refs/heads/main/banner.png" height="200" alt="Profile banner" />
-</p>
-
-<p align="center">
-  <strong>iOS Jailbreak Developer & Systems Tinkerer</strong><br />
-  Low level iOS internals, tweaks, and systems tooling.
-</p>
-
-<p align="center">
   <a href="https://x.com/itsangadd">X</a> •
   <a href="https://www.youtube.com/@itsangadd">YouTube</a> •
   <a href="https://t.me/itsangadd">Telegram</a> •
   <a href="https://matrix.to/#/@angad:mozilla.org">Matrix</a> •
   <a href="https://www.linkedin.com/in/angad-singh-577a06446/">LinkedIn</a> •
   <a href="mailto:angadsingh0@proton.me">Email</a>
+</p>
+
+  <strong>iOS Jailbreak Developer & Systems Tinkerer</strong><br />
+  Low level iOS internals, tweaks, and systems tooling.
 </p>
 
 ---

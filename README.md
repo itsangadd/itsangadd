@@ -35,5 +35,5 @@
 
 ## Featured Work
 
-- **[TwoUI](https://tweaks.itsangad.com/twoui/)** — Lock Screen customization tweak for iOS 15 – 26.0.1 inspired by AIM Pro and Waktos 2
-- **[VoltCC](https://tweaks.itsangad.com/voltcc/)** — Control Center theming engine for iOS 15.0 - 17.7.2.
+- **[TwoUI](https://twoui.itsangad.com/)** — Lock Screen customization tweak for iOS 15 – 26.0.1 inspired by AIM Pro and Waktos 2
+- **[VoltCC](https://voltcc.itsangad.com/)** — Control Center theming engine for iOS 15.0 - 17.7.2.

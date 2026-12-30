@@ -11,7 +11,7 @@
   <a href="mailto:angad@itsangad.com">Email</a> •
   <a href="https://www.youtube.com/@itsangadd">YouTube</a> •
   <a href="https://www.linkedin.com/in/angad-singh-577a06446/">LinkedIn</a> •
-  <a href="https://x.com/itsangadd">X</a>
+  <a href="https://x.com/itsangadd">Twitter</a>
 </p>
 
 ---

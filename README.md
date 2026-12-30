@@ -1,24 +1,26 @@
 <h1 align="center">Hey 👋 I'm Angad</h1>
 
 <p align="center">
-  <a href="https://x.com/itsangadd">X</a> •
-  <a href="https://www.youtube.com/@itsangadd">YouTube</a> •
-  <a href="https://t.me/itsangadd">Telegram</a> •
-  <a href="https://matrix.to/#/@angad:mozilla.org">Matrix</a> •
-  <a href="https://www.linkedin.com/in/angad-singh-577a06446/">LinkedIn</a> •
-  <a href="mailto:angadsingh0@proton.me">Email</a>
+  <strong>iOS Jailbreak Developer &amp; Systems Tinkerer</strong><br />
+  Low-level iOS internals, tweaks, and systems tooling.
 </p>
 
-  <strong>iOS Jailbreak Developer & Systems Tinkerer</strong><br />
-  Low level iOS internals, tweaks, and systems tooling.
+<p align="center">
+  <a href="https://mastodon.social/@itsangadd">Mastodon</a> •
+  <a href="https://bsky.app/profile/itsangadd.bsky.social">Bluesky</a> •
+  <a href="mailto:angad@itsangad.com">Email</a> •
+  <a href="https://www.youtube.com/@itsangadd">YouTube</a> •
+  <a href="https://www.linkedin.com/in/angad-singh-577a06446/">LinkedIn</a> •
+  <a href="https://x.com/itsangadd">X</a>
 </p>
 
 ---
 
 ## Focus
 
-- **iOS & Apple internals:** Jailbreak tooling, tweak development, and low-level debugging.
-- **Languages I actually use:** Objective-C, C, C++, Swift, Java, Rust, Go, and Python.
+- **iOS &amp; Apple Internals:** Jailbreak tooling, tweak development, and low-level debugging.
+- **Systems &amp; Tooling:** Practical utilities and experiments across low-level and modern runtimes.
+- **Languages I Actually Use:** Objective-C, C, C++, Swift, Java, Rust, Go, and Python.
 
 <p>
   <img src="https://img.shields.io/badge/Objective--C-3A95E3?style=for-the-badge&logo=apple&logoColor=white" alt="Objective-C" />&nbsp;
@@ -35,5 +37,11 @@
 
 ## Featured Work
 
-- **[TwoUI](https://twoui.itsangad.com/)** — Lock Screen customization tweak for iOS 15 – 26.0.1 inspired by AIM Pro and Waktos 2
-- **[VoltCC](https://voltcc.itsangad.com/)** — Control Center theming engine for iOS 15.0 - 17.7.2.
+- **[TwoUI](https://twoui.itsangad.com/)** — Lock Screen customization tweak for iOS 15 – 26.0.1 inspired by AIM Pro and Waktos 2.
+- **[VoltCC](https://voltcc.itsangad.com/)** — Control Center theming engine for iOS 15.0 – 17.7.2.
+
+---
+
+## Reach Out
+
+Email me at angad@itsangad.com

@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://mastodon.social/@itsangadd">Mastodon</a> •
-  <a href="https://bsky.app/profile/itsangadd.bsky.social">Bluesky</a> •
+  <a href="https://bsky.app/profile/angad.itsangad.com">Bluesky</a> •
   <a href="mailto:angad@itsangad.com">Email</a> •
   <a href="https://www.youtube.com/@itsangadd">YouTube</a> •
   <a href="https://www.linkedin.com/in/angad-singh-577a06446/">LinkedIn</a> •
